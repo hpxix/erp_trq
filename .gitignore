@@ -1,0 +1,18 @@
+# Ignore log files
+*.log
+logs/
+frontend/logs/
+
+# Ignore lock files
+locks/
+frontend/locks/
+
+# Ignore private directories
+frontend/private/
+
+# Ignore test files
+.test_log
+
+# Ignore temporary files
+*.tmp
+*.temp
